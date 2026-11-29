@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+/dist/
+/build/
+/.next/
+/out/
+
+# Deployment
+/.vercel/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Test and coverage output
+/coverage/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
